@@ -1,6 +1,6 @@
 ---
 ---
-# CAOS Governance
+# CAOS Governance Framework
 
 
 The Center for Accessibility and Open Source (CAOS) is a nonprofit organization
@@ -243,6 +243,7 @@ standard policy lifecycle above.
 |---------|------|---------|
 | 0.1 | 2026-06-29 | Initial draft |
 | 0.2 | 2026-06-29 | All governance decisions resolved; bylaws references added |
+| 0.3 | 2026-12-19 | Editorial: title changed to "CAOS Governance Framework" |
 
 ---
 
