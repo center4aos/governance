@@ -1,6 +1,6 @@
 ---
 ---
-# Contributor Covenant Code of Conduct
+# CAOS Code of Conduct
 
 ## Our Pledge
 
@@ -88,3 +88,4 @@ Community Impact Guidelines were inspired by [Mozilla's code of conduct enforcem
 | Version | Date | Summary |
 |---------|------|---------|
 | 0.1 | 2026-06-29 | Adopted Contributor Covenant 2.1 with CAOS-specific enforcement contacts |
+| 0.2 | 2026-12-19 | Editorial: title changed to "CAOS Code of Conduct" |

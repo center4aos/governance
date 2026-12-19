@@ -1,6 +1,6 @@
 ---
 ---
-# Accessibility Statement
+# CAOS Website Accessibility Statement
 
 ## Our Commitment
 
@@ -44,3 +44,4 @@ This statement was last reviewed 2026-06-29.
 | Version | Date | Summary |
 |---------|------|---------|
 | 0.1 | 2026-06-29 | Initial draft |
+| 0.2 | 2026-12-19 | Editorial: title changed to "CAOS Website Accessibility Statement" |
