@@ -97,7 +97,9 @@ Issue discussions prior to the PR have no fixed timeline.
 
 CAOS working groups and committees develop proposals, conduct community consultation, and carry out specific organizational functions. Volunteering for a working group is one of the most direct ways to shape CAOS policy and programs.
 
-[PLACEHOLDER: Link to working-groups.md and advisory-council.md once those documents exist.]
+The [CAOS Advisory Board Charter](committees/advisory-board-charter.md) describes the Advisory Board: what it is, how to join, and what advisors and CAOS can expect from each other.
+
+[PLACEHOLDER: Link to working-groups.md once that document exists.]
 
 ---
 
