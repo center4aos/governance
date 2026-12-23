@@ -42,7 +42,7 @@ Just as there are many different ways to contribute, there are many different wa
 | Get involved in a program or activity | Submit an issue in that program's repository | "Submit an Issue" link at the bottom of that program's page |
 | Suggest a program or activity | [Contact page](https://caos.org/contact/) | programs@caos.org |
 | Volunteer or get involved | [Contact page](https://caos.org/contact/) | volunteer@caos.org |
-| Apply to join the CAOS Advisory Board | [Contact page](https://caos.org/contact/) | cab@caos.org |
+| Apply to join the CAOS Advisory Board | [Advisory Board page](https://caos.org/advisory-board/) | cab@caos.org |
 | Report an accessibility problem | [Contact page](https://caos.org/contact/) | accessibility@caos.org |
 | Ask a general question | [Contact page](https://caos.org/contact/) | info@caos.org |
 
